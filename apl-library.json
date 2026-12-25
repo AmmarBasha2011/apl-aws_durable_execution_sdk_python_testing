@@ -1,0 +1,20 @@
+{
+  "name": "aws_durable_execution_sdk_python_testing",
+  "package": "aws-durable-execution-sdk-python-testing",
+  "version": "1.0.0",
+  "title": "مكتبة aws_durable_execution_sdk_python_testing للغة APL",
+  "description": "مكتبة aws_durable_execution_sdk_python_testing للغة APL. كلمات عربية للغة APL تلف حزمة aws_durable_execution_sdk_python_testing.",
+  "entry": "aws_durable_execution_sdk_python_testing_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aws-durable-execution-sdk-python-testing"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aws_durable_execution_sdk_python_testing"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aws_durable_execution_sdk_python_testing"
+}
